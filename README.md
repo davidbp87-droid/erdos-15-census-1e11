@@ -37,6 +37,10 @@ python3 verify15.py                       # independent sieve to 10^6
 sum implementation, with a negative control (deleting a prime changes
 the result). A second full run with a different segment size is logged
 in `census15_1e11_seg18.log` and must agree on every checkpoint.
+Follow-up 2026-12-26 (FOLLOWUP.md): a second, separately written program
+`census15_alt.c` (bit-packed segments, stored offsets, block summation)
+was run over the full 10^11 range; `compare_alt.py` confirms exact
+agreement on all integer checkpoint fields (S to 6.9e-18).
 
 ## Novelty search (2026-12-24, search-limited)
 Checked OEIS (no sequence for these extrema/partial sums found),
